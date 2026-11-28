@@ -1,0 +1,19 @@
+mode 50 | grid 2 | key/scale 9 1
+2x40 |1.1.1     1.1.2     1.1.3     1.1.4     |
+     |A2 v100   --        C3 v90    --        |
+strips ['A2  ', '----', 'C3  ', '----', 'E3  ', 'C3* ', '----', '----', '~G3 ', '----', '----', '----', '----', '----', 'A2  ', '----']
+SEL lit [0, 2, 4, 5] | [ON] lit (accent) [] | SOLO lit [5]
+C Pent Maj  C#3->D3 D#3->E3 F3->E3 F#3->G3 G#3->A3 A#3->A3 B3->C4
+C Pent Min  C#3->C3 D3->D#3 E3->D#3 F#3->G3 G#3->G3 A3->A#3 B3->A#3
+C Major     C#3->D3 D#3->E3 F#3->G3 G#3->A3 A#3->B3
+C Minor     C#3->D3 E3->D#3 F#3->G3 A3->G#3 B3->A#3
+C Harm Min  C#3->D3 E3->D#3 F#3->G3 A3->G#3 A#3->B3
+C Mel Min   C#3->D3 E3->D#3 F#3->G3 G#3->A3 A#3->B3
+C Dorian    C#3->D3 E3->D#3 F#3->G3 G#3->A3 B3->A#3
+C Phrygian  D3->C#3 E3->D#3 F#3->G3 A3->G#3 B3->A#3
+C Lydian    C#3->D3 D#3->E3 F3->F#3 G#3->A3 A#3->B3
+C Mixolyd   C#3->D3 D#3->E3 F#3->G3 G#3->A3 B3->A#3
+C Locrian   D3->C#3 E3->D#3 G3->F#3 A3->G#3 B3->A#3
+C Chromatic 
+Lock on -> immediately: ('Snapped 5 notes to C Minor', 'Ctrl+Z in Live undoes it') | C#3 -> ['D3'] | settings still open True
+close -> overlay Snapped 5 notes to C Minor

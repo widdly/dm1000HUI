@@ -1,0 +1,24 @@
+mode 50 | grid 2 | key/scale 9 1
+2x40 |1.1.1     1.1.2     1.1.3     1.1.4     |
+     |A2 v100   --        C3 v90    --        |
+strips ['A2  ', '----', 'C3  ', '----', 'E3  ', 'C3* ', '----', '----', '~G3 ', '----', '----', '----', '----', '----', 'A2  ', '----']
+SEL lit [0, 2, 4, 5] | [ON] lit (accent) [] | SOLO lit [5]
+editor, steps 1-4           |1.1.1     1.1.2     1.1.3     1.1.4     |
+                            |A2 v100   --        C3 v90    --     1/4|
+V-pot 6 turned -> steps 5-8 |1.2.1     1.2.2     1.2.3     1.2.4     |
+                            |E3 v80    C#3M v70  --        --     2/4|
+knob 2 = V-pot 6 (step 6)   |1.2.1     1.2.2     1.2.3     1.2.4     |
+                            |E3 v80    D3M v70   --        --     2/4|
+   step 6 now [1.25, 1.25, 1.25]
+INC -> Length layer         |1.2.1     1.2.2     1.2.3     1.2.4     |
+                            |1 glide   1         --        --        |
+settings 1/2                |Key       Scale     Lock      Def vel   |
+                            |A         Pent Min  off       100       |
+knob 3 -> Lock on           |Snapped 1 note to A Pent Min            |
+                            |Ctrl+Z in Live undoes it                |
+Tab > -> settings 2/2       |Snapped 1 note to A Pent Min            |
+                            |Ctrl+Z in Live undoes it                |
+knob 1 -> New len up        |Snapped 1 note to A Pent Min            |
+                            |Ctrl+Z in Live undoes it                |
+V-pot 2 -> back to group 1  |Snapped 1 note to A Pent Min            |
+                            |Ctrl+Z in Live undoes it                |

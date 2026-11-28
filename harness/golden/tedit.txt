@@ -1,0 +1,10 @@
+Delete + SEL 3 -> ('delete_track', 2) ('Deleted track Trk2', 'Ctrl+Z in Live to undo')
+Duplicate + SEL 3 -> ('duplicate_track', 2)
+Delete + DAW SAVE -> ('delete_scene', 1)
+Delete + EFFECT -> ('delete_device', 0) ('Deleted Reverb', 'Ctrl+Z in Live to undo')
+Duplicate + EFFECT -> ("Live can't duplicate devices", 'from a remote script')
+device mode, Delete + V-pot 2 press -> ('clear_envelope', 'Param 2')
+frozen: turn V-pot 2 -> value unchanged True Frozen track: unfreeze it in Live to edit
+SEL 4 held + V-pot 4 anticlockwise -> fold_state 1 Trk3 folded
+  clockwise -> fold_state 0
+OPTION + INC inside the rack -> Mid EQ ('Trk0: Mid EQ', 'Chain 2/3: Mid')

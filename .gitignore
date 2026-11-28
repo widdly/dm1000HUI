@@ -1,0 +1,16 @@
+# build output (zips go on GitHub releases, not in the repo)
+/builds/
+/pkg/
+# old builds unpacked for regress.sh, and its work folders
+/r[0-9]*/
+/_runA/
+/_runB/
+# Python
+__pycache__/
+*.pyc
+# kept on this PC only: build notes, planning, the assistant's working file
+/notes/
+/docs/TESTPLAN_r131-r143.md
+/docs/ASSUMPTIONS_r131-r143.md
+/docs/MANUAL_future.md
+/CLAUDE.md

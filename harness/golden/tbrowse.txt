@@ -1,0 +1,25 @@
+hold EFFECT 1 s -> |SWAP Audio Effects > Reverb > Halls  2/3|
+   | Small Hall    [Big Hall]    Plate      | SA=Brws leds=[(1, 'on'), (1, 'off')] | target True
+turn V-pot 1 -> |SWAP Audio Effects > Reverb > Halls  3/3|
+   |   Big Hall     [Plate]                 | SA=- leds=[]
+Tab left (up) -> |SWAP Audio Effects > Reverb          2/3|
+   |     Reverb     [Halls>]     Rooms>     | SA=- leds=[(1, 'on')]
+Tab left again -> |SWAP Audio Effects                   2/2|
+   |    Chorus>    [Reverb>]                | SA=- leds=[]
+push V-pot (open Audio Effects) -> |SWAP Audio Effects > Reverb          1/3|
+   |                [Reverb]     Halls>     | SA=- leds=[(1, 'off')]
+turn + push (open Reverb) -> |SWAP Audio Effects > Reverb > Halls  1/3|
+   |              [Small Hall]   Big Hall   | SA=- leds=[(1, 'on')]
+open Halls, push loads -> ('Big Hall',) | arms unchanged False
+    |Loaded Big Hall                         |
+   |                                        | SA=Dv 1 leds=[(1, 'off')]
+EFFECT short -> browse None target None |Reverb: not a rack                      |
+   |hold [EFFECT] to hot-swap it            | SA=- leds=[]
+INSERT -> |INSERT after Reverb:                 1/6|
+   |            [Audio Effects>] Max for Liv| SA=Brws leds=[(0, 'on'), (0, 'on'), (0, 'off')]
+Audio Effects > Reverb (device folder) -> |INSERT Audio Effects > Reverb        1/3|
+   |                [Reverb]     Halls>     | SA=- leds=[(0, 'off'), (0, 'on')]
+push loads default Reverb, inserted -> Reverb insert mode during load 2 | browse None
+   track insert mode now 0
+ASSIGN -> browse kind swap
+PAN -> browse None mode -1

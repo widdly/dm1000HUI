@@ -1,0 +1,6 @@
+exec(open("harness/tstep.py").read().split("n0=len(clip.notes)")[0])
+press(0x1B,0); tick(2); print("settings open, group", u0._menu_index(), "| layer", SH.step_layer)
+press(0x14,0); tick(2); print("INC -> group", u0._menu_index(), "| layer", SH.step_layer, "|", screen()[0][:20])
+press(0x14,0); tick(2); print("INC again (last group) -> group", u0._menu_index())
+press(0x1B,7); tick(2); print("DEC -> group", u0._menu_index(), "| layer", SH.step_layer)
+press(0x1B,0); tick(2); press(0x14,0); tick(2); print("closed, INC -> layer", SH.step_layer)

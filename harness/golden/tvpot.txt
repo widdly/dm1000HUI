@@ -1,0 +1,18 @@
+V-pot 3 push -> arm True
+OPTION + push -> pan reset 0.0 | arm unchanged True
+device mode: True
+device-mode push -> arm False
+again -> arm True
+ON led of armed track 3: ['t2:off', 't3:off', 't7:on']
+muted+armed: ON msgs in 1.2 s: 2
+OPTION + SOLO 5 -> soloed: 12
+AUTO SEND -> soloed: 0
+AUTO MUTE -> muted: 0
+REC/RDY ALL (one armed) -> armed: 0
+again -> armed: 12
+AUTO PAN held -> nudge_down False
+released -> False
+AUTO PLUGIN -> device on 1
+calls ['redo', 'scene_fire', 'capture_and_insert_scene', 'stop_all_clips'] | back_to_arranger False
+dev before Reverb
+CTRL+INC -> last device EQ Eight

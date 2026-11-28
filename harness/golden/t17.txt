@@ -1,0 +1,9 @@
+0 dB tracks -> desk raw: [12400] (expect 13168 at 0 dB; 0 = empty strips)
+desk raw 16383 -> Live 1.0000 (6.0 dB), desk sent back to no move
+desk raw 14768 -> Live 0.9411 (3.6 dB), desk sent back to no move
+desk raw 13168 -> Live 0.8795 (1.2 dB), desk sent back to no move
+desk raw  9968 -> Live 0.5958 (-6.2 dB), desk sent back to no move
+desk raw  5168 -> Live 0.2922 (-18.5 dB), desk sent back to no move
+desk raw  2768 -> Live 0.1187 (-34.2 dB), desk sent back to no move
+desk raw     0 -> Live 0.0000 (-inf dB), desk sent back to no move
+play LED on port1: [(176, 12, 14), (176, 44, 68), (176, 12, 14), (176, 44, 3)]  port2: []

@@ -1,0 +1,8 @@
+DIRECT (device mode) -> [(0, 'Prm1'), (1, 'Prm2'), (2, 'PnAm'), (3, 'Prm4')]
+after 2 s -> []
+after 3.2 s -> []
+turn V-pot 2 -> []
+3.5 s later -> []
+flipped, move fader 2 -> []
+custom assign mode -> []
+assign mode after 4 s (stays) -> []

@@ -1,0 +1,9 @@
+tracks: ['Trk0', 'Trk1', 'Trk2'] | devices on Trk0 ['Reverb', 'EQ Eight']
+stored: ['dm1000hui_set_id', 'dm1000hui_state'] | 1237 chars
+  slot 3 -> {'n': 'EQ Eight', 'p': [1], 't': ['t', 0]} | custom 1 -> {'d': {'n': 'Reverb', 'p': [0], 't': ['t', 0]}, 'i': 3, 'n': 'Pan Amount'}
+reloaded: slot 3 True | custom b1 V1 True | b2 V6 True | bank 2 | joy Param 1 on False | grid 6
+devices reordered -> slot 3 still EQ: True | custom 1 still Reverb param: True
+other Set opened -> slots [] custom []
+  nothing written to it yet: True
+rack: slot 1 ref {'n': 'Delay', 'p': [2, 0, 0], 't': ['t', 0]}
+rack reloaded: slot 1 True | custom V4 True

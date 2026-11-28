@@ -1,0 +1,3 @@
+device mode, turn V-pot 14 -> lcd group 3 (expect 3)
+flipped, move fader 6 -> lcd group 1 (expect 1)
+flipped, move fader 10 -> lcd group 2 (expect 2)

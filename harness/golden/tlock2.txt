@@ -1,0 +1,7 @@
+locked: EQ Eight (Live selection: Delay)
+DEC 1st -> EQ Eight | ('Locked to EQ Eight in Live', '[DEC] again: unlock + previous device')
+DEC after 2.8 s -> EQ Eight | [DEC] again: unlock + previous device
+DEC again in time -> Reverb | lock None
+INC then DEC (different keys) -> EQ Eight | [DEC] again: unlock + previous device
+DIRECT 1st -> EQ Eight | [DIRECT] again: unlock, follow Live
+DIRECT again -> Delay | lock None

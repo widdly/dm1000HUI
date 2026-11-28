@@ -1,0 +1,14 @@
+custom held 0.5 s -> assign False mode 30
+custom held 1.2 s (still down) -> assign True
+release -> assign still True
+short press -> assign False mode 30
+EFFECT held 1.2 s, still down -> ['browse_swap']
+release -> ['browse_swap']
+EFFECT short -> ['browse_swap', 'rack_step']
+slot 1 short -> filled True
+slot 1 held 1.2 s (still down) -> filled False
+release -> filled False active None
+custom key down -> mode 30 assign False
+still held 1.2 s -> assign True
+release -> assign True
+press in assign mode -> assign False mode 30

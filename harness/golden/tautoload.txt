@@ -1,0 +1,6 @@
+start: |SWAP Audio Effects > Reverb > Halls  2/3|
+turn 1 click -> loaded right away? False
+after 0.5 s -> []
+two quick clicks back -> loaded only [] |    |              [Small Hall]   Big Hall   | SA=- leds=[(1, 'on'), (1, 'off'), (1, 'on')]
+up a level, turn onto folder -> loads nothing True
+insert mode, turn -> loads nothing True

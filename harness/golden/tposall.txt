@@ -1,0 +1,3 @@
+pan -> bottom-right cell: ['Par=0. 2/5', 'Par=0.50  ']
+send A -> bottom-right cell: ['Par=0. 2/5', 'Par=0.50  ']
+device -> bottom-right cell: ['Par=0. 2/5', 'Par=0.50  ']

@@ -1,0 +1,23 @@
+exec(open("harness/tstep.py").read().split("n0=len(clip.notes)")[0])
+Clock.t+=3; tick(5)
+def view(lab): t,b,s=screen(); print("%-26s|%s|\n%-26s|%s|" % (lab, t, "", b))
+view("cells, Note layer")
+clip.is_playing=True; clip.playing_position=0.55; tick(3); view("playing step 3")
+clip.is_playing=False; tick(2)
+vpot(5,0) if False else None
+u0.receive_midi((0xB0,0x45,0x41)); tick(2); view("V-pot 6 touched -> 2/4")
+for k in (2,3,4): press(0x14,0)
+tick(2); view("Delay layer"); press(0x14,0); tick(2); view("Velocity layer"); press(0x14,0); tick(2)
+print("== closed mode")
+for lab,z,p in (("PAN",0x0B,2),("AUX1/[AUX]",0x0B,7),("FLIP",0x0C,3),("EFFECT",0x09,5),("bank >",0x0A,3),("custom key",0x17,3),("input patch",0x17,1)):
+    press(z,p); tick(2); print("  %-12s -> mode %d" % (lab, SH.mode), "| flip", SH.flip, "| base", SH.base)
+joy=insts[2][1]; joy.receive_midi((0xBE,0,8)); joy.receive_midi((0xBE,1,8)); tick(2); print("  DIRECT       -> mode", SH.mode)
+joy.receive_midi((0xBE,0,0)); Clock.t+=0.2; joy.receive_midi((0xBE,1,0)); tick(2); print("  ROUTING 1    -> slots", [x is not None for x in SH.slots][:2], "| mode", SH.mode)
+SONG.__dict__["metronome"]=False; press(0x0F,2); tick(2); print("  metronome (DAW key) still works ->", SONG.metronome)
+press(0x1B,0); tick(2); view("F1 -> settings"); press(0x1B,0); tick(2); print("  F1 again -> settings", SH.menu)
+print("== scale lock snap")
+clip.notes.append([61,3.0,0.25,90,False])                        # C#3: not in A pent minor
+press(0x1B,0); vpot(2,1); tick(1); press(0x1B,0); tick(3); print(" ", SH.overlay, "| C#3 ->", [n[0] for n in clip.notes if n[1]==3.0])
+print("== OPTION + INC (next clip) / AUX6 leaves")
+key(0x19,5,True); press(0x14,0); key(0x19,5,False); tick(2); print("  OPTION+INC ->", SH.overlay)
+press(0x0C,1); tick(2); print("  AUX6 -> mode", SH.mode)

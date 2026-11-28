@@ -1,0 +1,13 @@
+custom bank 1 -> V1 Param 2 | SA Cst1
+Tab right -> bank 2 | V1 None | SA Cst2 | ('Custom bank 2 of 8', '0 V-pots assigned')
+assign mode in bank 2 -> SA Asg2
+assign V1 in bank 2 -> Param 2 | bank1 V1 still Param 2
+Tab left -> bank 1 V1 Param 2
+Tab right x12 -> bank 8 (stops at 8)
+device mode, cell 8 of the 40x2 over 4 s -> ['          ', 'Par=0. 3/5', 'Par=0.50  ', 'Param 2   '] | groups 5
+empty track, dev -> None
+ASSIGN on empty track -> |INSERT on this track:                1/6| | kind insert autoload False
+   turn: nothing loads True
+COMPARE on empty track -> |INSERT on this track:                1/6| | kind insert autoload False
+   turn: nothing loads True
+EFFECT hold on empty track -> kind insert

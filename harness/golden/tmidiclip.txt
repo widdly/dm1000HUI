@@ -1,0 +1,11 @@
+MIDI group 1: |Transpose Velocity  Dynamics  Note Len  |C3-C4     avg 95    80-110    1.2/16    |
+Transpose +2 -> [62, 66, 69, 74] D3-D4     avg 95    80-110    1.2/16    |
+Velocity -5 -> [95, 75, 85, 105]
+Dynamics +1 -> [96, 74, 84, 106] D3-D4     avg 90    74-106    1.2/16    |
+Note length +1 -> [0.275, 0.275, 0.275, 0.55]
+Swing +2 -> [0.0, 0.275, 0.5, 0.775] |Quantize  Strength  Swing     Nudge     |[1/16]    100 %     +10 %     +0.2/64   |
+Nudge +1 -> [0.0625, 0.3375, 0.5625, 0.8375] [1/16]    100 %     +35 %     +1.2/6 2/4|
+Strength -2, Quantize -> ('quantize', 5, 0.8) [1/16]    80 %      +35 %     +1.2/6 2/4|
+MIDI group 4: |End       Colour    Launch    Duplicate |-         Colour 4  [Play]    [Dupl] 4/4|
+audio group 4: |RAM       Crop      Clip On   Dup Clip  |On        [Crop]    On        [Dupl]    |
+press RAM -> ram_mode False

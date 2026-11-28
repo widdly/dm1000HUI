@@ -1,0 +1,7 @@
+before lock: Reverb
+locked to EQ Eight: EQ Eight | ('Trk0: EQ Eight (2/2)', 'Locked: Page 1/1  params 1-6 of 6')
+select another track -> EQ Eight
+INC while locked -> EQ Eight | ('Locked to EQ Eight in Live', '[INC] again: unlock + next device')
+unlocked -> Delay
+shutdown 2x40: Ableton Live / DM1000HUI offline
+LEDs switched off: 3 | names blanked: 9 | fader msgs: 0

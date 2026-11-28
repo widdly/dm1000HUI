@@ -1,0 +1,5 @@
+AUTO PAN -> mode 20 menu 0
+turn V3 -> input Resampling
+push V3 -> menu 1 | mode 20 | armed unchanged True
+turn V3 -> channel 3/4
+push V3 -> mode -1 (back to pan -1)

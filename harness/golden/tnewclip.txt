@@ -1,0 +1,11 @@
+INSERT (empty slot 3)             ||NEW MIDI CLIP: 4 bars                   |slot 3  push:play OPT:no                
+V-pot 1 +3 clicks                 ||NEW MIDI CLIP: 1 bar                    |slot 3  push:play OPT:no                
+ALT + knob 1 +1                   ||NEW MIDI CLIP: 1 beat                   |slot 3  push:play OPT:no                
+V-pot 12 -1 (no ALT: bars)        ||NEW MIDI CLIP: 2 bars                   |slot 3  push:play OPT:no                
+push V-pot 14 -> calls [('create_clip', 8.0), 'fire'] | slot 3 clip? True | shown True | 1 Bass: Chords
+INSERT on slot 1 (has a clip)     ||NEW MIDI CLIP: 2 bars                   |slot 5 (next free)  push:play OPT:no    
+ALT + turn -> beats               ||NEW MIDI CLIP: 1 beat                   |slot 5 (next free)  push:play OPT:no    
+push -> calls [('create_clip', 1.0), 'fire'] | new clip in slot [1, 2, 3, 4, 5]
+INSERT twice -> menu open? False
+INSERT then AUX6 -> menu open? False | mode 50
+OPTION + push -> calls [('create_clip', 1.0)] | 1 Bass: Chords

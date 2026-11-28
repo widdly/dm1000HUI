@@ -1,0 +1,4 @@
+push fader 2 up from bottom: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+  motor moves while moving: [(176, 1, 20), (176, 33, 0)]
+  after release, fader set to: []
+pull it down: [0.0, 0.0, 0.0, 0.0, 0.0]

@@ -1,0 +1,25 @@
+PLAY while playing -> playing False
+OPTION + push -> pan 0.0 arm unchanged True
+joystick forward (127) -> Y param 0.0 (inverted: 0.0)
+== hold custom key -> assign mode | mode 30 assign True | SA Asg1 | names [(0, 'Prm1'), (1, 'Prm2'), (2, 'PnAm'), (3, 'Prm4')]
+   |CUSTOM ASSIGN bank 1: turn a V-pot      |
+   |SEL clears an assigned V-pot            |
+== turn V-pot 11 (picked) | mode 30 assign True | SA - | names []
+   |V11> Reverb                         1/20|
+   |                [Param 1]     Param 2   |
+== push V-pot 11 -> assigned | mode 30 assign False | SA Cst1 | names []
+   |V-pot 11 = Param 1                      |
+   |:                                       |
+   custom[10] = Param 1
+== short press -> custom mode | mode 30 assign False | SA - | names []
+   |V11 :                                   |
+   |Param 1  Par=0.50                    3/4|
+== turn V-pot 11 +5 | mode 30 assign False | SA - | names []
+   |V11 :                                   |
+   |Param 1  Par=0.55                    3/4|
+   value 0.5 -> 0.55
+SEL 11 in assign mode -> custom[10] None
+PAN -> mode -1 | DIRECT LED False
+DIRECT -> mode 10 | DIRECT LED True
+metronome off, playing: ['0:on', '1:off', '4:on', '6:off']
+metronome on, playing:  ['1:on', '4:off', '6:on', '9:off']

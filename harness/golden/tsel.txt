@@ -1,0 +1,4 @@
+SEL 4 (not selected) -> selected Trk3 | clip view True
+SEL 4 again -> clip False device True
+SEL 4 again -> clip True device False
+SEL 6 -> selected Trk5 clip True

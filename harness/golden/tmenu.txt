@@ -1,0 +1,17 @@
+F1 -> menu True | 2x40 ('Tempo     Groove    Swing     Metronome ', '120       100%      0%        off    1/3') | cell 8 TIME
+scribbles 1-8 ['Tmpo', 'Grov', 'Swng', 'Metr', 'LQnt', 'NLen', 'Play', '    '] | 9-16 ['RQnt', 'OvDb', 'Auto', '    ', '    ', '    ', '    ', '    ']
+knob 1 x2 -> tempo 122.0
+OPTION + knob 1 -> tempo 121.9
+V-pot 4 -> metronome True | ENTER 4 lit True
+V-pot 5 (Launch Q) -> group LNCH | launch q 5 | 1/2       4 bars    on        
+V-pot 7 down -> play new False
+INC -> group REC | Rec Quant Overdub   Auto Arm            
+V-pot 9 -> rec quant 1 | V-pot 10 -> overdub True
+INC at last group -> still REC
+Tab < -> group LNCH
+ring V-pot 1 (tempo) 37
+F1 -> menu False | cell 8 back to mode
+reopen -> same group LNCH
+V-pot push -> menu False
+OPTION + F1 -> joystick learn [] | menu False
+F1 while assigning -> learn None | menu False

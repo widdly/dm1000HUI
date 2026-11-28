@@ -1,0 +1,10 @@
+flip True mode 10
+F1 -> learning True
+1) flipped, turn V-pots 2 and 4 -> joystick pair ['Param 2', 'Param 4'] | track 2 volume unchanged True
+patch mode 20 flip True
+2) patch + flip, AUX6 + push V-pot 3 -> volume unchanged True
+   menu 0 mode 20
+   patch exited -> mode 40
+   tracks 12
+   empty strips on unit 8: [2, 3, 4, 5, 6, 7]
+3) flipped device fader, no track, AUX6 + SEL -> param Param 11 now 1.0 (default None )

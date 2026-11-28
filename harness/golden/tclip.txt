@@ -1,0 +1,19 @@
+EDIT TOOL -> mode 40 | clip view True ['show_loop']
+   |1 Bass: Bass Loop                       |Audio clip                              |
+   |Gain      Transpose Detune    Warp      |0.0 dB    +0 st     +0 ct     Beats     |
+turn V2 +2 -> transpose 2 |Gain      Transpose Detune    Warp      |0.0 dB    +2 st     +0 ct     Beats     |
+push V2 -> transpose 0
+push V1 (gain) -> gain 0.399 -0.0 dB
+turn V9 (launch mode) -> 0 |End       Colour    Launch    Clear Env |-         Colour 1  [Play]    [Clear 3/4|
+turn V6 (position +1 bar) -> 4.0 20.0 |Loop      Position  Length    Start     |On        2.1.1     4.0.0     1.1.1  2/4|
+ALT + turn V7 (length) -> 16.25
+push V5 (loop) -> looping False
+MIDI clip -> |1 Bass: Chords                          |MIDI clip                               |
+V13 grid +1, push ->  show_loop |End       Colour    Launch    Duplicate |-         Colour 1  [Play]    [Dupl]    |
+push V14, V15 -> ['show_loop']
+MIDI: turn V1 (gain) -> |Transpose Velocity  Dynamics  Note Len  |no notes  no notes  no notes  no not 1/4|
+no arming: True
+flip: fader 2 -> transpose 12 | group 0
+flip: fader 9 -> launch 0 | group 2
+EDIT TOOL again -> mode 50
+clip mode then PAN -> mode -1

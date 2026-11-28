@@ -1,0 +1,46 @@
+mode 50 | grid 2 | key/scale 9 1
+2x40 |1.1.1     1.1.2     1.1.3     1.1.4     |
+     |A2 v100   --        C3 v90    --        |
+strips ['A2  ', '----', 'C3  ', '----', 'E3  ', 'C3* ', '----', '----', '~G3 ', '----', '----', '----', '----', '----', 'A2  ', '----']
+SEL lit [0, 2, 4, 5] | [ON] lit (accent) [] | SOLO lit [5]
+audio clip -> mode 50 | audio view True | lane on faders 0 | lanes ['Track Volume', 'Track Panning', 'A-Reverb', None]
+hello: ('AUDIO EDITOR: Drum Loop', 'Faders: Volume  V-pots: Pan')
+fader param: StepLane | menu groups ['STEP', 'PAGE', 'TIME', 'LNCH', 'REC'] | STEP items [('step_grid', 'follow')] | PAGE items [('pg_copy', 'pg_rotate', 'pg_clear')]
+2x40 |1.1.1     1.1.2     1.1.3     1.1.4     |
+     |0.0dB     0.0dB     0.0dB     0.0dB  1/4|
+strips ['C   ', 'C   ', 'C   ', 'C   ', 'C   ', 'C   ', 'C   ', 'C   ']
+[SEL] lit [0, 1, 2, 3, 4, 5, 6, 7] | [ON] lit []
+[SEL] 3 -> mute: locks {2: 0.0} | envelope True | [SEL] lit [0, 1, 3, 4, 5, 6, 7] | strip 3 mute
+[SEL] 3 again -> locks {} | [SEL] lit [0, 1, 2, 3, 4, 5, 6, 7]
+fader 5 -> locks {4: 0.618} | [ON] lit [4]
+[SEL] 5 (set step) -> mute: {4: 0.0}
+[SEL] 5 again -> value back: True {4: 0.618}
+V-pot 6 +2 -> pan locks {5: 0.08} | volume {4: 0.618} | strip 6 4R   | top 1.2.1     1.2.2     1.2.3     1.2.4     
+ALT + V-pot 6 +1 -> pan 0.088
+OPTION + V-pot +1 -> every set pan step: {5: 0.128, 6: -0.08}
+[INC] -> ('V-pots: ENV 3 Mixer A-Reverb', 'faders: ENV 1 Mixer Track Volume') | V-pot lane 2
+V-pot 1 +5 -> send A locks {0: 0.1}
+[DEC] -> V-pot lane 1
+fader 6, [ON] 6 -> volume cleared: {4: 0.618} | pan kept True | [ON] lit [4]
+OPTION + [ON] 5 -> slides [4]
+OPTION + push V5 -> |5: 1.2.1 Volume -5.5dB~ Pan C           |
+push V6 (pan set) -> Step 6: Pan back to the base | pan {6: -0.08}
+push V6 again -> Step 6: Pan at its base already
+[SOLO] 7 -> volume {4: 0.618, 6: 0.925} | SOLO lit [6]
+[SOLO] 7 again -> volume {4: 0.618} | SOLO lit []
+[SOLO] 5 (set, sliding) -> 0.925
+again -> back 0.618
+[SOLO] on a muted step -> Step 3 is muted
+cells |1.1.1     1.1.2     1.1.3     1.1.4     |
+      |0.0dB     0.0dB     0.0dB     0.0dB  1/4|
+playhead on step 5 -> meter 7
+ROUTING 2 -> lane 1 | SELECT ASSIGN cell Env2
+fader 1 on pan -> pan locks {0: -0.5, 6: -0.08}
+pan strips ['0.0 ', '0.0 ', '0.0 ', '0.0 ']
+ROUTING 2 again -> lane 0
+Copy page -> volume locks {4: 0.618, 20: 0.618} | pan {0: -0.5, 6: -0.08, 16: -0.5, 22: -0.08} | Page 1 copied to page 2
+Clear page 1 -> volume locks {20: 0.618} | pan {16: -0.5, 22: -0.08} | Page 1 cleared (envelope steps)
+hold ROUTING 1 -> lanes ['Track Volume', 'Track Panning', 'A-Reverb', None] | on faders 0
+unwarped clip -> ('AUDIO EDITOR: Drum Loop', 'Not warped: steps follow the beat grid')
+MIDI clip -> audio view False | lane None | fader param StepVelocity | menu ['NOTE', 'STEP', 'PAGE', 'TIME']
+[AUX6] -> mode -1

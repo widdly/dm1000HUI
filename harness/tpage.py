@@ -1,0 +1,27 @@
+# Page tools (PAGE group of the [F1] menu) and Page follow.
+exec(open("harness/tlocks.py").read().split("routing(3); tick(2)")[0])
+routing(3); tick(2); press(0,5); press(0,5); tick(3); Clock.t+=1.5; tick(2)
+u0.receive_midi((0xB0,0x01,0x60)); u0.receive_midi((0xB0,0x21,0x00)); tick(3); Clock.t+=1
+print("lane 3 locks", {k: round(v,2) for k,v in u0._lane_read(2)["locks"].items()}, "| pages", u0._step_pages(clip))
+routing(3)                                  # velocity back on the faders
+def knob(k, d): u0.receive_midi((0xB0,0x48+k,(0x40 if d>0 else 0)|8)); tick(2)
+def sel(k): press(0x1C, 2+k)
+press(0x1B,0); press(0x14,0); press(0x14,0); t,b,s=screen(); print("F1, INC, INC ->", u0._menu_group()[0], "|%s|\n%30s|%s|" % (t, "", b))
+print("strips", s)
+p1=[n for n in notes() if n[0] < 4.0]
+sel(0); print("SELECT 1 (copy) ->", SH.overlay[0], "| pages", u0._step_pages(clip), "| page 2 notes == page 1:", [(round(t-4,3),p,v) for t,p,v,m in notes() if t>=4.0] == [(round(t,3),p,v) for t,p,v,m in p1])
+print("   lane 3 locks", sorted(u0._lane_read(2)["locks"]), "| undo", UNDO[-2:])
+Clock.t+=2; tick(2); clip.loop_end=8.0; clip.end_marker=8.0   # (keep 2 pages for the rest)
+knob(1, 1); print("Rotate right ->", [n for n in notes() if n[0] < 4.0][:3], "| locks", sorted(u0._lane_read(2)["locks"]))
+knob(1, -1); print("Rotate left  ->", [n for n in notes() if n[0] < 4.0][:3], "| locks", sorted(u0._lane_read(2)["locks"]))
+knob(2, 1); print("Octave up ->", [n[1] for n in notes() if n[0] < 4.0])
+knob(2, -1); print("Octave down ->", [n[1] for n in notes() if n[0] < 4.0])
+knob(0, 1); print("turn Copy ->", SH.overlay)
+Clock.t+=2; tick(2)
+sel(3); print("SELECT 4 (clear) ->", SH.overlay[0], "| page 1 notes", [n for n in notes() if n[0] < 4.0], "| locks", sorted(u0._lane_read(2)["locks"]))
+press(0x14,0); press(0x14,0); press(0x14,0); press(0x1B,7); press(0x1B,7); press(0x1B,7); press(0x1B,7); print("group", u0._menu_group()[0], "|", screen()[0])
+sel(2); print("SELECT 3 (Follow) ->", SH.step_follow)
+press(0x1B,0); clip.is_playing=True; clip.playing_position=5.0; tick(3); print("menu closed, playing at beat 5 -> page", SH.step_page)
+clip.playing_position=0.5; tick(3); print("beat 0.5 -> page", SH.step_page)
+clip.is_playing=False; SH.step_page=1; SH.step_cache=None; press(0x1B,0); press(0x14,0); print("reopen, INC ->", u0._menu_group()[0]); n=len(UNDO)
+sel(0); print("page 2, copy ->", SH.overlay[0], "| pages", u0._step_pages(clip), "| loop end", clip.loop_end, "| undo", UNDO[n:])

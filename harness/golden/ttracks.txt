@@ -1,0 +1,22 @@
+mode 50 | grid 2 | key/scale 9 1
+2x40 |1.1.1     1.1.2     1.1.3     1.1.4     |
+     |A2 v100   --        C3 v90    --        |
+strips ['A2  ', '----', 'C3  ', '----', 'E3  ', 'C3* ', '----', '----', '~G3 ', '----', '----', '----', '----', '----', 'A2  ', '----']
+SEL lit [0, 2, 4, 5] | [ON] lit (accent) [] | SOLO lit [5]
+start                  Trk0 slot 2   |1.1.1     1.1.2     1.1.3     1.1.4     |
+                                     |A2 v100   --        C3 v90    --     1/4|
+CHANNEL + (skips audio, group) Trk3 slot 2   |STEP EDITOR: Bass B                     |
+                                     |Guessed C Pent Maj  ([F1]: settings)    |
+CHANNEL + (empty slot) Trk4 slot 2   |Select a clip or press AUX6 to exit     |
+                                     |Trk4: Verse (empty)  INSERT: new        |
+CHANNEL + at the end   Trk4 slot 2   |Select a clip or press AUX6 to exit     |
+                                     |Trk4: Verse (empty)  INSERT: new        |
+BANK + (ignored)       Trk4 slot 2   |Select a clip or press AUX6 to exit     |
+                                     |Trk4: Verse (empty)  INSERT: new        |
+INSERT on the empty slot Trk4 slot 2   |NEW MIDI CLIP: 4 bars                   |
+                                     |slot 2  push:play OPT:no                |
+push -> new clip, playing Trk4 slot 2   |STEP EDITOR: New                        |
+                                     |Stored C Chromatic  ([F1]: settings)    |
+   new clip: New [C|Chromatic|1/16||3/4] | fired True | mode 50
+CHANNEL - x2           Trk0 slot 2   |STEP EDITOR: Bassline                   |
+                                     |Guessed A Pent Min  ([F1]: settings)    |

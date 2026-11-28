@@ -1,0 +1,5 @@
+COMPARE -> |..ETS Audio Effects > Reverb > Halls 2/3|
+device changed while browsing -> |..ETS Audio Effects > Reverb > Halls 1/3|
+push (exit COMPARE) -> |Param 1   Param 2   PanAmount Param 4   | | browsing False
+2 s later -> |Param 1   Param 2   PanAmount Param 4   |
+ASSIGN push -> |Loaded Plate                            |

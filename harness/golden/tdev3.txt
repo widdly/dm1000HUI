@@ -1,0 +1,11 @@
+start (Reverb: 20 params)                    device=Reverb    params 1-4
+Tab left at first group of first device      device=Reverb    params 1-4
+Tab right x4 -> last group of Reverb         device=Reverb    params 17-20
+Tab right past last -> next device           device=EQ Eight  params 1-4
+Tab right -> EQ group 2                      device=EQ Eight  params 5-8
+Tab right past last of the last device       device=EQ Eight  params 5-8
+Tab left x2 -> past first -> prev device (last group) device=Reverb    params 17-20
+BYPASS on Reverb: Device On 0 -> LED ['0x46']
+BYPASS again: Device On 1
+SELECT 1 on quantized 'Mode': 1, LED ['0x42', '0x42']
+SELECT 2 on continuous 'Param 6' -> default: 0.25

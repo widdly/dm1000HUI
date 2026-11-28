@@ -1,0 +1,22 @@
+mode 50 | grid 2 | key/scale 9 1
+2x40 |1.1.1     1.1.2     1.1.3     1.1.4     |
+     |A2 v100   --        C3 v90    --        |
+strips ['A2  ', '----', 'C3  ', '----', 'E3  ', 'C3* ', '----', '----', '~G3 ', '----', '----', '----', '----', '----', 'A2  ', '----']
+SEL lit [0, 2, 4, 5] | [ON] lit (accent) [] | SOLO lit [5]
+== lock off, E3 on step 5
+ |CHORD 5: E3 dim                         |
+ | maj  min [dim] aug  sus2  sus4         | strip 'dim ' notes [64, 67, 70]
+ +6 |CHORD 5: E3 sus4                        |
+    | aug  sus2 [sus4] 6  m6  7              | strip 'sus4' notes [64, 69, 71]
+ SOLO press -> single [64]
+== lock on (A pent min guessed -> set A Minor)
+ step 1: CHORD 5: E3 tri min  (scale)             | notes [64, 67, 71]
+ step 2: CHORD 5: E3 7th m7  (scale)              | notes [64, 67, 71, 74]
+ step 3: CHORD 5: E3 9th  (scale)                 | notes [64, 67, 71, 74, 77]
+ step 4: CHORD 5: E3 11th  (scale)                | notes [64, 67, 71, 74, 77, 81]
+ step 5: CHORD 5: E3 13th  (scale)                | notes [64, 67, 71, 74, 77, 81, 84]
+ step 6: CHORD 5: E3 sus2  (scale)                | notes [64, 65, 71]
+ list line | 7th  9th  11th  13th [sus2] sus4       |
+== leave the editor with [PAN]
+ faders sent: []
+ SEL LEDs off for steps: True | mode 50

@@ -1,0 +1,6 @@
+PAIR down: option True pin False
+PAIR+SEL vol 0.85
+PAIR up: option False LED off sent False
+EDIT TOOL: pin True LED on True
+EDIT TOOL again: pin False
+DAW OPTION/ALL still OPTION: True

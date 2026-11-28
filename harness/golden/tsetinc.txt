@@ -1,0 +1,10 @@
+mode 50 | grid 2 | key/scale 9 1
+2x40 |1.1.1     1.1.2     1.1.3     1.1.4     |
+     |A2 v100   --        C3 v90    --        |
+strips ['A2  ', '----', 'C3  ', '----', 'E3  ', 'C3* ', '----', '----', '~G3 ', '----', '----', '----', '----', '----', 'A2  ', '----']
+SEL lit [0, 2, 4, 5] | [ON] lit (accent) [] | SOLO lit [5]
+settings open, group 0 | layer 0
+INC -> group 1 | layer 0 | Grid      New len   
+INC again (last group) -> group 2
+DEC -> group 1 | layer 0
+closed, INC -> layer 1

@@ -1,0 +1,9 @@
+start                              device=Reverb    group=0 (params 1-4)
+Tab left at first group            device=Reverb    group=0 (params 1-4)
+Tab right x5 (Reverb has 20 -> 5 groups) device=EQ Eight  group=0 (params 1-4)
+Tab right past last -> next device device=EQ Eight  group=1 (params 5-8)
+Tab right past last of last device device=EQ Eight  group=1 (params 5-8)
+Tab left past first -> prev device device=EQ Eight  group=0 (params 1-4)
+BYPASS: Device On 1 | bypass LED msgs: [(176, 44, 70)]
+SELECT 1 on quantized 'Mode': 0 | sel1 LED: [(176, 44, 66)]
+SELECT 2 on continuous param 6 -> default: 0.9

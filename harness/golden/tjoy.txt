@@ -1,0 +1,19 @@
+joystick before assign: param1 untouched = 0.5
+F1:
+   |JOYSTICK: turn the knob for X (L/R)     |
+   |X: -   (F1: cancel)                     |
+LCD knob 2 turned (X picked, value kept True):
+   |JOYSTICK: turn the knob for Y (F/B)     |
+   |X: Param 2   (F1: cancel)               |
+V-pot 10 turned (Y picked):
+   |Joystick  X: Param 2                    |
+   |          Y: Param 10                   |
+pair: [('Param 2', 'Param 10')]
+joystick X=1,Y=127 -> 0.5 0.0
+joystick X centre -> 0.5
+joystick off: X stays 0.5
+other device (EQ): Reverb pair: (<__main__.DParam object at >, <__main__.DParam object at >)
+back to Reverb pair kept: True
+F1 twice (cancel):
+   |JOYSTICK: turn the knob for X (L/R)     |
+   |X: -   (F1: cancel)                     |

@@ -1,0 +1,29 @@
+== hold custom key -> assign mode | mode 30 assign True | SA Asg1 | names [(0, '    '), (1, '    '), (2, '    '), (3, '    ')]
+   |CUSTOM ASSIGN bank 1: turn a V-pot      |
+   |SEL clears an assigned V-pot            |
+== turn V-pot 11 once -> picked, menu opens | mode 30 assign True | SA - | names []
+   |V11> Reverb                         1/20|
+   |                [Param 1]     Param 2   |
+== turn V-pot 11 +2 -> menu moves | mode 30 assign True | SA - | names []
+   |V11> Reverb                         2/20|
+   |     Param 1    [Param 2]     Pan Amount|
+== turn V-pot 11 -1 | mode 30 assign True | SA - | names []
+   |V11> Reverb                         1/20|
+   |                [Param 1]     Param 2   |
+== push V-pot 11 -> assigned, back to custom | mode 30 assign False | SA Cst1 | names []
+   |V11 :                                   |
+   |Param 1  Par=0.50                       |
+   custom[10] = Param 1 | arms unchanged True
+push V-pot 11 in custom mode -> arm toggled True
+== turn V-pot 11 +5 | mode 30 assign False | SA - | names []
+   |V11 :                                   |
+   |Param 1  Par=0.55                    3/4|
+   value 0.5 -> 0.55
+== assign mode, turn V-pot 2 | mode 30 assign True | SA Asg1 | names [(1, 'Prm1')]
+   |V2> Reverb                          1/20|
+   |                [Param 1]     Param 2   |
+== then turn V-pot 11 (already assigned: menu starts at its parameter) | mode 30 assign True | SA - | names [(1, '    ')]
+   |V11> Reverb                         1/20|
+   |                [Param 1]     Param 2   |
+ENTER box in assign mode -> still assign mode True custom[1] None
+SEL 11 clears -> None

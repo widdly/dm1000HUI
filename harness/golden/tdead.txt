@@ -1,0 +1,3 @@
+dead parameters: no crash | dev_params now 20
+after next poll: device Reverb | params 20
+forget_set -> dev None selected [] browse None

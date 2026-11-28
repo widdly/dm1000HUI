@@ -1,0 +1,9 @@
+ASSIGN -> |SWAP Audio Effects > Reverb > Halls  2/3| | key assign
+  turn -> loads nothing True
+  push -> loaded ['Plate'] | browsing False | 40x2: |Loaded Plate                            |
+COMPARE -> |..ETS Audio Effects > Reverb > Halls 2/3| | COMPARE led ["[(7, 'on')]"]
+  turn -> loaded ['Small Hall']
+  push -> no reload True | browsing False
+COMPARE, Tab left, push on folder -> still browsing True |..ETS Audio Effects > Reverb > Halls 1/3|
+COMPARE again -> browsing None
+COMPARE then ASSIGN -> key assign

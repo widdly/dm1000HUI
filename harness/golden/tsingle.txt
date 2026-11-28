@@ -1,0 +1,3 @@
+hold SEL2 + press SEL4 -> selected 3 | list [3]
+SEL LEDs lit: [3]
+SOLO strip4 -> soloed: [3]

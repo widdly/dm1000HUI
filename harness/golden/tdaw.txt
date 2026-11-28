@@ -1,0 +1,11 @@
+ONLINE      metronome True LED ['0x42']
+QUICKPUNCH  overdub   True LED ['0x44']
+PRE/POST    punch in/out True True
+IN at 10    loop 10.0 + 6.0 (end stays 16)
+OUT at 20   loop 10.0 + 10.0
+AUDITION    playhead 10.0
+AUTO FADER/WRITE  auto-arm True  session rec True
+MONI STATUS monitoring 1
+calls: ['re_enable_automation', 'capture_midi', 'tap_tempo', 'set_or_delete_cue', 'jump_to_next_cue', 'jump_to_prev_cue', 'show Arranger', 'show Session', 'show Browser', 'hide Browser']
+RTZ still works -> 0.0
+V-pot click: normal 0.0200, with ALT held 0.0050

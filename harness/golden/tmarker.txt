@@ -1,0 +1,10 @@
+mode 50 | grid 2 | key/scale 9 1
+2x40 |1.1.1     1.1.2     1.1.3     1.1.4     |
+     |A2 v100   --        C3 v90    --        |
+strips ['A2  ', '----', 'C3  ', '----', 'E3  ', 'C3* ', '----', '----', '~G3 ', '----', '----', '----', '----', '----', 'A2  ', '----']
+SEL lit [0, 2, 4, 5] | [ON] lit (accent) [] | SOLO lit [5]
+empty clip -> name 'Lead [C|Chromatic|1/16||3/4]' | notes [] | ('STEP EDITOR: Lead', 'Stored C Chromatic  ([F1]: settings)')
+after settings -> name 'Lead [C#|Locrian|1/8T|L|1]' | grid in clip 7 True
+other clip -> 9 1 False | name Bassline | Guessed A Pent Min  ([F1]: settings)
+back -> stored 1 10 3 True 4 | ('STEP EDITOR: Lead', 'Stored C# Locrian  ([F1]: settings)')
+renamed by hand, tag kept -> 1 5 3 True 4 | STEP EDITOR: My Lead

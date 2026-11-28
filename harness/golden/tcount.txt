@@ -1,0 +1,7 @@
+counter LEDs: [(176, 12, 22)] ['0x0', '0x1', '0x42']
+first full send: ['01 00 11 00 11 20 20 20']
+sixteenth 1->2         msgs ['02']  display [   1.01.02]
+beat 1->2              msgs ['01 00 12']  display [   1.02.01]
+bar 1->12              msgs ['04 00 13 00 12 01']  display [  12.03.04]
+no change              msgs []  display [  12.03.04]
+bar 123                msgs ['04 00 14 00 13 02 01']  display [ 123.04.04]

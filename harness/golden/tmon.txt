@@ -1,0 +1,10 @@
+track Trk2 can_be_armed True monitor missing
+ON down -> mute unchanged True
+ON released (no turn) -> mute toggled True
+hold ON + turn cw -> monitor 2 (2 = Off)
+turn cw again -> monitor 2 (clamped)
+turn ccw x2 -> monitor 0 (0 = In)
+release -> mute unchanged True | pan unchanged True
+40x2 overlay: ('Trk2: Monitor In', 'hold [ON] + turn: In / Auto / Off')
+track without monitoring: ON down -> muted at once True
+   release -> unchanged True

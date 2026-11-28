@@ -1,0 +1,4 @@
+ALT+INC -> Delay
+ALT+DEC -> Reverb
+plain INC -> EQ Eight
+old CTRL key + INC (plain step) -> Delay

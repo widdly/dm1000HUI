@@ -1,0 +1,6 @@
+INC -> slot 2 | detail Bass Fill | |1 Bass: Bass Fill                       | | 1 Bass: Bass Fill
+INC -> slot 3 | detail Bass Fill | |Trk0: Scene 3 (empty)                   | | 1 Bass: Bass Fill
+INC -> slot 4 | detail Chords B | |1 Bass: Chords B                        | | 1 Bass: Chords B
+INC -> slot 4 | detail Chords B | |Last clip slot of Trk0                  | | Last clip slot of Trk0
+DEC -> slot 3 | detail Chords B | |Trk0: Scene 3 (empty)                   | | Last clip slot of Trk0
+CTRL+DEC -> slot 2 | detail Bass Fill | |1 Bass: Bass Fill                       | | 1 Bass: Bass Fill

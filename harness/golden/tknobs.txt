@@ -1,0 +1,8 @@
+custom mode, nothing turned: rings [(1, '0x0'), (2, '0x0'), (3, '0x0')] | knobs ['Param 1', None, None, None]
+turn V-pot 6: rings [(0, '0x0'), (1, '0x27'), (2, '0x23')] | knobs [None, 'Param 4', 'Mode', None]
+LCD knob 3 -> V-pot 7 param 0.5 -> 1.5 | cust_last 6 | rings [(2, '0x26')]
+== x | mode 30 assign False | SA - | names []
+   |                                        |
+   |                                        |
+   lcd: |                                        |
+device mode: knobs ['Param 1', 'Param 2', 'Pan Amount', 'Param 4'] rings [(0, '0x26'), (1, '0x26'), (2, '0x16'), (3, '0x27')]

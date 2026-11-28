@@ -1,0 +1,8 @@
+AUX6 -> mode 40 LED on: True
+AUX6 again -> mode -1 LED off: True
+EDIT TOOL -> mode -1
+OPTION+SEL vol -> 0.85 selected? False
+option True track at strip2 True Trk2
+vol 0.85 fader param <__main__.Param object at >
+reset called Trk2 2 param <__main__.Param object at > is vol True
+ after 0.85

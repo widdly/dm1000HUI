@@ -1,0 +1,26 @@
+mode 50 | grid 2 | key/scale 9 1
+2x40 |1.1.1     1.1.2     1.1.3     1.1.4     |
+     |A2 v100   --        C3 v90    --        |
+strips ['A2  ', '----', 'C3  ', '----', 'E3  ', 'C3* ', '----', '----', '~G3 ', '----', '----', '----', '----', '----', 'A2  ', '----']
+SEL lit [0, 2, 4, 5] | [ON] lit (accent) [] | SOLO lit [5]
+SEL 1 off -> 8 notes (was 9)
+SEL 1 on again -> [(0.0, 57, 100, False)]
+V-pot 3 +2 (C3, chromatic) -> [(0.5, 62, 90, False)]
+OPTION+AUX6 -> settings True | Key       Scale     Lock      Def vel   
+settings V-pot 3 -> lock True
+push -> settings False
+locked V-pot 3 +1 (D3 -> next A pent-min note) -> [(0.5, 64, 90, False)]
+ALT + V-pot 3 +1 (semitone despite lock) -> [(0.5, 65, 90, False)]
+SOLO5 + V-pot x2 -> [(1.0, 64, 80, False), (1.0, 69, 80, False), (1.0, 74, 80, False), (1.0, 79, 80, False)] | scribble while held 7th  after E3* 
+SOLO5 press -> single: [(1.0, 64, 80, False)]
+ON 1 -> accent: [(0.0, 57, 100, False)] | [ON] lit False
+ON 1 again -> [(0.0, 57, 100, False)] | [ON] lit False
+fader 4 up on empty step -> [(0.75, 65, 79, False)]
+fader 10 -> [(2.13, 62, 60, False)]
+push V-pot 3 -> 3: F3 v90 len 1 glide                   
+Tab > -> 1 | 2.3.1     2.3.2     2.3.3     2.3.4      | ['----', '----', '----', '----']
+Tab > on last page -> 1 | Tab again: add 16 steps to the clip     
+Tab > again -> 2 | loop_end 12.0
+playhead meters: [(4, 2)]
+undo calls: ['begin', 'end', 'begin', 'end']
+AUX6 -> mode -1 | flip False

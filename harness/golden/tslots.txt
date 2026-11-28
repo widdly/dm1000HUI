@@ -1,0 +1,13 @@
+start (free hand, Trk0 Reverb selected) controls=Reverb   appointed=Reverb   active=None slots=['-', '-', '-'] mode=-1
+slot 1 pressed (empty) -> lock Reverb controls=Reverb   appointed=Reverb   active=0 slots=['Reverb', '-', '-'] mode=10
+select track 2 in Live (Delay)       controls=Reverb   appointed=Reverb   active=0 slots=['Reverb', '-', '-'] mode=10
+slot 2 pressed -> lock Delay         controls=Delay    appointed=Delay    active=1 slots=['Reverb', 'Delay', '-'] mode=10
+select track 1 in Live               controls=Delay    appointed=Delay    active=1 slots=['Reverb', 'Delay', '-'] mode=10
+slot 1 -> back to Reverb             controls=Reverb   appointed=Reverb   active=0 slots=['Reverb', 'Delay', '-'] mode=10
+   LEDs over 1.2 s: ['1+', '1-', '2+', '1+', '1+', '2-', '2+']
+DIRECT -> free hand (follows selection) controls=Reverb   appointed=Reverb   active=None slots=['Reverb', 'Delay', '-'] mode=10
+slot 2 then slot 1                   controls=Reverb   appointed=Reverb   active=0 slots=['Reverb', 'Delay', '-'] mode=10
+INC (from slot 1's Reverb)           controls=Reverb   appointed=Reverb   active=0 slots=['Reverb', 'Delay', '-'] mode=10
+hold slot 2 -> cleared               controls=Reverb   appointed=Reverb   active=0 slots=['Reverb', '-', '-'] mode=10
+slot 2 again (empty) -> lock selected controls=Reverb   appointed=Reverb   active=1 slots=['-', 'Reverb', '-'] mode=10
+PAN key -> pan mode, slot stays      controls=Reverb   appointed=Reverb   active=1 slots=['-', 'Reverb', '-'] mode=-1

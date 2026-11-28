@@ -1,0 +1,4 @@
+stepped? octave True | pan False | volume-like 0..1 False
+turn V2 +4 clicks -> octave 3.0
+turn back 1 -> 2.0
+flipped fader 2 swept up -> octave 2.0

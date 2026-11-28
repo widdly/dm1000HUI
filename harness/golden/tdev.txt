@@ -1,0 +1,53 @@
+== startup (pan mode)
+   LCD |Param 1   Param 2   PanAmount Param 4   |
+       |Par=0.50  Par=0.50  Pan=0.00  Par=0.50  |
+   SELECT ASSIGN:  Pan
+   strips 1-8: ['Trk0', 'Trk1', 'Trk2', 'Trk3', 'Trk4', 'Trk5', 'Trk6', 'Trk7', 'Trk0', 'Trk1', 'Trk2', 'Trk3', 'Trk4', 'Trk5', 'Trk6', 'Trk7']  9-16: ['Trk8', 'Trk9', 'Tr10', 'Tr11', 'Ret0', 'Ret1', 'Mstr', '    ', 'Trk8', 'Trk9', 'Tr10', 'Tr11', 'Ret0', 'Ret1', 'Mstr', '    ']
+   blue hand appointed: Reverb
+== after overlay time
+   LCD |Param 1   Param 2   PanAmount Param 4   |
+       |Par=0.50  Par=0.50  Pan=0.00  Par=0. 1/5|
+   SELECT ASSIGN:  Pan
+   strips 1-8: ['Trk0', 'Trk1', 'Trk2', 'Trk3', 'Trk4', 'Trk5', 'Trk6', 'Trk7']  9-16: ['Trk8', 'Trk9', 'Tr10', 'Tr11', 'Ret0', 'Ret1', 'Mstr', '    ']
+== F1 -> device mode
+   LCD |Param 1   Param 2   PanAmount Param 4   |
+       |Par=0.50  Par=0.50  Pan=0.00  Par=0. 1/5|
+   F1 LED: []
+== overlay gone
+   LCD |JOYSTICK: turn the knob for X (L/R)     |
+       |X: -   (F1: cancel)                     |
+   SELECT ASSIGN:  Pan
+   strips 1-8: ['Trk0', 'Trk1', 'Trk2', 'Trk3', 'Trk4', 'Trk5', 'Trk6', 'Trk7']  9-16: ['Trk8', 'Trk9', 'Tr10', 'Tr11', 'Ret0', 'Ret1', 'Mstr', '    ']
+== V-pot 9 turned +5 (param 9 group)
+   LCD |JOYSTICK: turn the knob for X (L/R)     |
+       |X: -   (F1: cancel)                     |
+== V-pot 6 turned +1 -> group params 5-8
+   LCD |JOYSTICK: turn the knob for X (L/R)     |
+       |X: -   (F1: cancel)                     |
+   param 6 value 0.500 -> 0.500
+== LCD knob 2 +3 (param 6)
+   LCD |JOYSTICK: turn the knob for Y (F/B)     |
+       |X: Param 2   (F1: cancel)               |
+   'Mode' (quantized) now 0
+== Tab right -> params 9-12
+   LCD |Mode      Param 6   Param 7   Param 8   |
+       |Mod=0.00  Par=0.50  Par=0.50  Par=0. 2/5|
+== Tab right x2 -> 17-20 (page 2)
+   LCD |Param 13  Param 14  Param 15  Param 16  |
+       |Par=0.50  Par=0.50  Par=0.50  Par=0. 4/5|
+== page 2 settled
+   LCD |Param 13  Param 14  Param 15  Param 16  |
+       |Par=0.50  Par=0.50  Par=0.50  Par=0. 4/5|
+== [EFFECT] -> next device
+   LCD |Reverb: not a rack                      |
+       |hold [EFFECT] to hot-swap it            |
+   blue hand appointed: Reverb
+== F1 again -> back to pan
+   LCD |Param 13  Param 14  Param 15  Param 16  |
+       |Par=0.50  Par=0.50  Par=0.50  Par=0. 4/5|
+== AUX 1 (send A)
+   LCD |Param 13  Param 14  Param 15  Param 16  |
+       |Par=0.50  Par=0.50  Par=0.50  Par=0. 4/5|
+   SELECT ASSIGN: SndA
+device mode idle 10 s: port1 10 msgs, port2 10 msgs (pings: 10)
+one param changed in Live -> []

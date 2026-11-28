@@ -1,0 +1,15 @@
+mode 50 | grid 2 | key/scale 9 1
+2x40 |1.1.1     1.1.2     1.1.3     1.1.4     |
+     |A2 v100   --        C3 v90    --        |
+strips ['A2  ', '----', 'C3  ', '----', 'E3  ', 'C3* ', '----', '----', '~G3 ', '----', '----', '----', '----', '----', 'A2  ', '----']
+SEL lit [0, 2, 4, 5] | [ON] lit (accent) [] | SOLO lit [5]
+[F1] -> NOTES: ('Key       Scale     Lock      Def vel   ', 'A         Pent Min  off       100    1/6')
+SELECT 1 (Key) -> key/scale 2 6 | ('Key from Live: D Dorian', 'stored in the clip when [F1] closes')
+Whole Tone in Live, SELECT 2 -> ("Live's scale Whole Tone: not in the list", 'key and scale unchanged') | still 2 6
+knob 4 -3 -> Def vel 97
++2, -9 -> Def vel 92
+[F1] closes -> clip name Bassline [D|Dorian|1/16||3/4|V92]
+V-pot 4 on an empty step -> velocity [92]
+untagged clip, Scale Mode on -> 7 9 | ('STEP EDITOR: Riff', "Live's G Mixolyd  ([F1]: settings)")
+Scale Mode off -> guessed 7 0 | Guessed G Pent Maj  ([F1]: settings)
+back to the tagged clip -> def vel 92 | key/scale 2 6

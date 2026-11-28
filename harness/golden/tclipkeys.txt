@@ -1,0 +1,13 @@
+group 3: |End       Colour    Launch    Clear Env |-         Colour 6  [Play]    [Clear]   |
+press V11 -> fire | -         Colour 6  [Stop]    [Clear]   |
+press V11, V12 -> ['stop', 'clear_env'] | ('Envelopes cleared ', '')
+group 4: On        [Crop]    On        [Dupl] 4/4|
+BYPASS -> muted True
+ASSIGN -> |SAMPLE into this slot:               1/5| | filter 5
+  open Loops, turn -> loaded so far []
+  press -> loaded Beat2.wav into slot 1: True | browsing False | filter 0
+COMPARE turn x2 -> ['Beat1.wav', 'Beat2.wav', 'Beat3.wav'] | |SAMPLES Samples > Loops              3/3|
+INSERT (audio) -> |SAMPLE into the slot below:          1/5|
+  loaded Beat1.wav into slot 3: True
+INSERT + push (MIDI) -> show_loop | slot 3 has clip True | detail is new True
+flipped fader 11 touched -> ['fire']

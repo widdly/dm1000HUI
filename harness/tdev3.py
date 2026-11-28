@@ -1,0 +1,16 @@
+exec(open("harness/tdev.py").read().split("tick(30); show(\"startup (pan mode)\")")[0])
+tick(30); drain(); SH=sys.modules['dm1000hui_shared']
+cur=lambda: SONG.view.selected_track.view.selected_device
+def st(l): print("%-44s device=%-9s params %d-%d" % (l, cur().name, SH.lcd_group*4+1, SH.lcd_group*4+4))
+def tab(d): u0.receive_midi((0xB0,0x4C,0x54 if d>0 else 0x14)); tick(2)
+st("start (Reverb: 20 params)"); tab(-1); st("Tab left at first group of first device")
+for k in range(4): tab(1)
+st("Tab right x4 -> last group of Reverb"); tab(1); st("Tab right past last -> next device")
+tab(1); st("Tab right -> EQ group 2"); tab(1); st("Tab right past last of the last device")
+tab(-1); tab(-1); st("Tab left x2 -> past first -> prev device (last group)")
+dev=cur(); on=dev.parameters[0]; Clock.t+=1; drain(); press(u0,0x1C,6); tick(2); o=drain()
+print("BYPASS on %s: Device On %s -> LED %s" % (dev.name, on.value, [hex(b[2]) for b in o["DM1000HUI"] if b[1]==0x2C and b[2]&0x0F==6]))
+Clock.t+=1; press(u0,0x1C,6); tick(2); print("BYPASS again: Device On", on.value)
+SH.lcd_group=1; tick(2); q=dev.parameters[5]; Clock.t+=1; drain(); press(u0,0x1C,2); tick(2); o=drain()
+print("SELECT 1 on quantized '%s': %s, LED %s" % (q.name, q.value, [hex(b[2]) for b in o["DM1000HUI"] if b[1]==0x2C and b[2]&0x0F==2]))
+p6=dev.parameters[6]; p6.value=0.9; p6.__dict__['default_value']=0.25; Clock.t+=1; press(u0,0x1C,3); tick(2); print("SELECT 2 on continuous '%s' -> default:" % p6.name, p6.value)
